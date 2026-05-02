@@ -1,0 +1,47 @@
+.stone-texture {
+    background-image: radial-gradient(circle at 50% 50%, rgba(26, 26, 26, 0.8) 0%, rgba(10, 10, 10, 1) 100%), url('https://lh3.googleusercontent.com/aida-public/AB6AXuAks9sxvJWXUNaM4WPuVMNoyixxxeX5T4cC9jZwivz5H_iBxGaCiLn0llbqrdGPbxmQ9BkgJBgXdyLD3hdVnNkXMQlFuQjjKU8RbqzstJLNmd0HbNWWwziWB33WU1TU5RBwb7vGGTMGWHrvTINBFLeyk23h6hrmBi-VIPLOB7EDDN-87gmDpls0dPKVfYxtaqbkEvx3rtpr3Wv1FMFSFMNomM3XZ8hEJq3ls-z6dikEIQht6S78wwAgBX2WAU15C5vyDAtfVwUR1nzg');
+}
+.cempasuchil-glow {
+    text-shadow: 0 0 12px rgba(255, 140, 0, 0.6);
+}
+.divider-glyph {
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+.divider-glyph::before, .divider-glyph::after {
+    content: "";
+    flex: 1;
+    border-bottom: 1px solid #564334;
+}
+.divider-glyph:not(:empty)::before {
+    margin-right: 1rem;
+}
+.divider-glyph:not(:empty)::after {
+    margin-left: 1rem;
+}
+
+body {
+    min-height: max(884px, 100dvh);
+}
+
+.icon-filled {
+    font-variation-settings: 'FILL' 1;
+}
+
+.bg-xolo {
+    background-image: url('assets/Xolo.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.dark-map {
+    border: 0;
+    filter: invert(100%) hue-rotate(180deg) grayscale(80%) contrast(120%);
+}
+
+.bg-cempasuchil {
+    background-image: url('assets/cempasuchil.png');
+    background-size: cover;
+    background-position: center;
+}

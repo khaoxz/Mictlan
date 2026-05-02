@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html class="dark" lang="es-MX">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Mictlán - Invitación Digital</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Inter:wght@100..900&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <script src="tailwind.config.js"></script>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body
+    class="bg-black text-on-background font-body-md selection:bg-primary-container selection:text-on-primary-container overflow-x-hidden relative">
+    
+    <!-- Global Background -->
+    <div class="fixed inset-0 z-[-1] pointer-events-none overflow-hidden">
+        <img src="assets/mictlantecuhtli_1.webp" alt="" class="w-full h-full object-cover opacity-30 blur-md scale-110" />
+        <div class="absolute inset-0 bg-gradient-to-b from-[#050505]/90 via-[#1a0800]/60 to-[#050505]/95"></div>
+    </div>
+    
+    <!-- TopAppBar -->
+    <header
+        class="fixed top-0 inset-x-0 w-full z-50 bg-[#0a0a0a]/70 backdrop-blur-md border-b border-[#3a1a00]/50 shadow-[0_4px_30px_rgba(0,0,0,0.5)]">
+        <div class="flex items-center justify-center w-full max-w-3xl mx-auto px-6 py-4">
+            <div class="flex items-center gap-3">
+                <h1
+                    class="font-serif italic tracking-widest text-lg uppercase text-[#FF8C00] font-bold drop-shadow-[0_0_8px_rgba(255,140,0,0.6)] text-center">
+                    Ximopanolti ic Mictlan</h1>
+            </div>
+        </div>
+    </header>
+    <main class="max-w-3xl mx-auto pt-20 px-4 pb-12 flex flex-col items-center">
+        <!-- Hero Section -->
+        <section class="w-full mt-stack-md text-center">
+            <div
+                class="relative w-full aspect-[4/5] md:aspect-video overflow-hidden border border-[#3a1a00] shadow-[0_0_20px_rgba(0,0,0,0.8)] group">
+                <img alt="Mictlantecuhtli"
+                    class="w-full h-full object-cover grayscale brightness-75 hover:grayscale-0 transition-all duration-1000"
+                    data-alt="A highly detailed cinematic illustration of Mictlantecuhtli, the Aztec god of the underworld, emerging from the shadows. The scene is illuminated by the flickering orange glow of thousands of cempasúchil flowers and ritual candles. Obsidian stones and ancient stone carvings frame the composition. The style is mystical, solemn, and dark, using a palette of deep obsidian blacks and vibrant cempasúchil orange accents to evoke a sacred Mexican heritage atmosphere."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrJ1TMHxJ6KM4KuuedP70otnIvqRHGkfhtdqg-MlL59zNvoluDCUxq5rncBPRvkqolvScj1sZCghoHEsw0w2EFrk-ibPja8BkcqfX0EXBRkABLleZLChcCsEMbTAqJ_SdTUVYwZz6kbTOcq4K3ts9dcm-NVgDqbASb2aY3CSfX7u0PcX3vZSC5vg54SRAjiQ-NfGO9yhXmelNb04mie3pCQKDFxj4bUBmwa5PU-cFqAmpqcteWOWoe8v31Ip-hzlkwizfb6gDAb_1h" />
+                <div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+            </div>
+            <div class="mt-stack-sm space-y-2">
+                <p class="font-label-sm text-primary uppercase tracking-[0.2em]">Honremos su memoria</p>
+                <h2 class="font-headline-xl text-headline-xl italic cempasuchil-glow">Bienvenidos al Mictlán</h2>
+            </div>
+        </section>
+        <!-- Divider -->
+        <div class="w-full my-stack-md divider-glyph text-outline">
+            <span class="material-symbols-outlined text-sm">skull</span>
+        </div>
+        <!-- Sinister Event Box -->
+        <div
+            class="w-full mt-stack-lg relative rounded-sm overflow-hidden bg-[#0a0a0a]/90 backdrop-blur-md border border-[#3a1a00] shadow-[0_0_40px_rgba(255,140,0,0.05)]">
+            <div
+                class="absolute inset-0 bg-gradient-to-b from-transparent via-[#2a0800]/20 to-transparent pointer-events-none">
+            </div>
+            <div
+                class="absolute top-0 left-0 right-0 h-[1px] bg-gradient-to-r from-transparent via-[#ff8c00]/30 to-transparent">
+            </div>
+
+            <div class="relative z-10 flex flex-col items-center p-8 gap-8">
+
+                <!-- Event Details -->
+                <section class="flex flex-col items-center text-center gap-4">
+                    <div
+                        class="p-3 rounded-full bg-[#1a0a00] border border-[#3a1a00] shadow-[0_0_15px_rgba(255,140,0,0.1)]">
+                        <span
+                            class="material-symbols-outlined text-[#ffb77d] text-2xl icon-filled">calendar_today</span>
+                    </div>
+                    <div>
+                        <p class="font-label-sm uppercase tracking-[0.2em] mb-2 text-[#a48c7a]">La Cita</p>
+                        <p
+                            class="font-headline-md text-headline-md text-[#e5e2e1] drop-shadow-[0_0_8px_rgba(255,255,255,0.1)]">
+                            Sábado, 02 de Noviembre</p>
+                        <p class="font-body-lg text-body-lg italic text-[#8a8a8a] mt-1">A partir de las 19:00 horas</p>
+                    </div>
+                </section>
+
+                <!-- Divider -->
+                <div class="w-[80%] h-[1px] bg-gradient-to-r from-transparent via-[#564334]/80 to-transparent"></div>
+
+                <!-- Countdown -->
+                <section class="flex flex-col items-center text-center gap-6 w-full">
+                    <h3
+                        class="font-headline-md text-headline-md italic text-[#c8c6c5] opacity-90 drop-shadow-[0_0_5px_rgba(200,200,200,0.1)]">
+                        El tiempo se agota...</h3>
+                    <div class="flex gap-4 sm:gap-6 justify-center w-full">
+                        <div
+                            class="flex flex-col items-center bg-[#050505] border border-[#2a2a2a] p-4 min-w-[80px] shadow-[inset_0_0_15px_rgba(0,0,0,0.8)] relative">
+                            <div
+                                class="absolute top-0 left-0 right-0 h-[1px] bg-gradient-to-r from-transparent via-[#ff8c00]/10 to-transparent">
+                            </div>
+                            <span id="countdown-days"
+                                class="font-headline-xl text-headline-xl text-[#ff8c00] cempasuchil-glow">00</span>
+                            <span class="font-label-sm text-[#564334] uppercase tracking-widest mt-1">Días</span>
+                        </div>
+                        <span class="font-serif text-3xl text-[#564334] self-center mt-[-20px]">:</span>
+                        <div
+                            class="flex flex-col items-center bg-[#050505] border border-[#2a2a2a] p-4 min-w-[80px] shadow-[inset_0_0_15px_rgba(0,0,0,0.8)] relative">
+                            <div
+                                class="absolute top-0 left-0 right-0 h-[1px] bg-gradient-to-r from-transparent via-[#ff8c00]/10 to-transparent">
+                            </div>
+                            <span id="countdown-hours"
+                                class="font-headline-xl text-headline-xl text-[#ff8c00] cempasuchil-glow">00</span>
+                            <span class="font-label-sm text-[#564334] uppercase tracking-widest mt-1">Horas</span>
+                        </div>
+                        <span class="font-serif text-3xl text-[#564334] self-center mt-[-20px]">:</span>
+                        <div
+                            class="flex flex-col items-center bg-[#050505] border border-[#2a2a2a] p-4 min-w-[80px] shadow-[inset_0_0_15px_rgba(0,0,0,0.8)] relative">
+                            <div
+                                class="absolute top-0 left-0 right-0 h-[1px] bg-gradient-to-r from-transparent via-[#ff8c00]/10 to-transparent">
+                            </div>
+                            <span id="countdown-minutes"
+                                class="font-headline-xl text-headline-xl text-[#ff8c00] cempasuchil-glow">00</span>
+                            <span class="font-label-sm text-[#564334] uppercase tracking-widest mt-1">Min</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- RSVP & Action -->
+                <section class="w-full mt-2 flex flex-col gap-4">
+                    <button
+                        class="w-full bg-[#0a0300] border border-[#ff8c00]/30 text-[#ffb77d] py-5 font-label-sm uppercase tracking-[0.2em] hover:bg-[#1a0800] hover:border-[#ff8c00]/60 hover:shadow-[0_0_25px_rgba(255,140,0,0.2)] transition-all duration-500 active:scale-95 flex items-center justify-center gap-3 relative overflow-hidden group">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-r from-transparent via-[#ff8c00]/5 to-transparent translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-1000">
+                        </div>
+                        <span class="material-symbols-outlined text-[18px]">chat</span>
+                        Sellar Asistencia
+                    </button>
+                    <p class="text-center font-body-md text-[#564334] text-sm italic">Confirma tu destino antes del 25
+                        de Octubre</p>
+                </section>
+
+            </div>
+        </div>
+        <!-- Location Section -->
+        <section class="w-full mt-stack-lg flex flex-col gap-stack-sm">
+            <h3 class="font-headline-lg text-headline-lg italic divider-glyph">¿Te llevo?</h3>
+            <div
+                class="w-full aspect-video border border-[#3a1a00] relative overflow-hidden shadow-[0_0_30px_rgba(0,0,0,0.8)] group bg-xolo">
+                <div class="absolute inset-0 bg-black/60 group-hover:bg-black/20 transition-all duration-1000"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-[#0a0a0a] via-[#0a0a0a]/80 to-transparent"></div>
+                <div class="absolute inset-0 flex flex-col items-center justify-end p-8 z-10">
+                    <p class="font-headline-md text-center mb-1 text-[#e5e2e1] drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]">
+                        Antiguo Colegio de San Ildefonso</p>
+                    <p class="font-body-md text-[#a48c7a] text-center mb-6">Centro Histórico, CDMX</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Antiguo+Colegio+de+San+Ildefonso"
+                        target="_blank" rel="noopener noreferrer"
+                        class="border border-[#564334] bg-[#0a0a0a]/80 backdrop-blur-sm text-[#ffb77d] px-8 py-3 font-label-sm uppercase tracking-widest hover:bg-[#1a0a00] hover:border-[#ff8c00]/50 hover:shadow-[0_0_15px_rgba(255,140,0,0.2)] transition-all flex items-center gap-2 group/btn">
+                        <span
+                            class="material-symbols-outlined text-[16px] group-hover/btn:translate-x-1 transition-transform">directions</span>
+                        Ver Ruta
+                    </a>
+                </div>
+            </div>
+
+            <!-- Dark Map -->
+            <div
+                class="w-full h-[300px] border border-[#3a1a00] overflow-hidden shadow-[0_0_30px_rgba(0,0,0,0.8)] relative mt-2">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3762.482701449833!2d-99.1332029!3d19.4355913!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85ce505b8a07157d%3A0x6ec0c5ec127f8723!2sAntiguo%20Colegio%20de%20San%20Ildefonso!5e0!3m2!1sen!2smx!4v1714631215286!5m2!1sen!2smx"
+                    width="100%" height="100%" class="dark-map" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <div class="absolute inset-0 pointer-events-none border border-[#ff8c00]/10"></div>
+            </div>
+        </section>
+        <!-- Gifts Section -->
+        <section
+            class="w-full mt-stack-lg p-stack-md stone-texture border border-outline-variant text-center space-y-stack-sm">
+            <span class="material-symbols-outlined text-primary text-4xl">featured_seasonal_and_gifts</span>
+            <h3 class="font-headline-lg text-headline-lg italic">Mesa de Regalos</h3>
+            <p class="font-body-md text-tertiary">Tu presencia es nuestro mayor regalo, pero si deseas tener un detalle,
+                puedes encontrar nuestra mesa aquí:</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4 mt-6 w-full px-4">
+                <!-- Amazon -->
+                <a href="#" target="_blank" rel="noopener noreferrer"
+                    class="flex flex-col items-center justify-center p-6 border border-[#564334] bg-[#0a0a0a]/80 backdrop-blur-sm text-[#ffb77d] hover:bg-[#1a0a00] hover:border-[#ff8c00]/50 hover:shadow-[0_0_15px_rgba(255,140,0,0.2)] transition-all group w-full sm:w-1/2 relative overflow-hidden">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-r from-transparent via-[#ff8c00]/5 to-transparent translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-1000">
+                    </div>
+                    <span
+                        class="material-symbols-outlined text-[24px] mb-2 icon-filled group-hover:scale-110 transition-transform">shopping_cart</span>
+                    <span class="font-headline-md text-xl italic mb-1 text-[#e5e2e1]">Amazon</span>
+                    <span
+                        class="font-label-sm uppercase tracking-widest text-[#a48c7a] mt-1 border-b border-transparent group-hover:border-[#ff8c00] transition-colors">Ver
+                        Lista</span>
+                </a>
+
+                <!-- Liverpool -->
+                <a href="#" target="_blank" rel="noopener noreferrer"
+                    class="flex flex-col items-center justify-center p-6 border border-[#564334] bg-[#0a0a0a]/80 backdrop-blur-sm text-[#ffb77d] hover:bg-[#1a0a00] hover:border-[#ff8c00]/50 hover:shadow-[0_0_15px_rgba(255,140,0,0.2)] transition-all group w-full sm:w-1/2 relative overflow-hidden">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-r from-transparent via-[#ff8c00]/5 to-transparent translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-1000">
+                    </div>
+                    <span
+                        class="material-symbols-outlined text-[24px] mb-2 icon-filled group-hover:scale-110 transition-transform">card_giftcard</span>
+                    <span class="font-headline-md text-xl italic mb-1 text-[#e5e2e1]">Liverpool</span>
+                    <span
+                        class="font-label-sm uppercase tracking-[0.15em] text-[#a48c7a] mt-1 border-b border-transparent group-hover:border-[#ff8c00] transition-colors">Evento:
+                        <span class="text-[#ffb77d]">12345678</span></span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-cempasuchil py-12 border-t border-[#3a1a00] w-full mt-stack-lg relative overflow-hidden">
+        <div class="absolute inset-0 bg-black/80"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-[#0a0a0a] via-transparent to-[#0a0a0a] pointer-events-none">
+        </div>
+        <div class="flex flex-col items-center gap-6 w-full max-w-3xl mx-auto text-center px-4 relative z-10">
+            <div class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-[#FF8C00] icon-filled">skull</span>
+                <span class="text-[#FF8C00] font-bold tracking-widest text-lg">MICTLÁN</span>
+            </div>
+            <div class="flex flex-wrap justify-center gap-margin">
+                <a class="font-serif text-sm italic text-[#D4D4D4] hover:text-[#FF8C00] underline decoration-dotted transition-all opacity-80 hover:opacity-100"
+                    href="#">Protocolo</a>
+                <a class="font-serif text-sm italic text-[#D4D4D4] hover:text-[#FF8C00] underline decoration-dotted transition-all opacity-80 hover:opacity-100"
+                    href="#">Ubicación del Mictlán</a>
+                <a class="font-serif text-sm italic text-[#D4D4D4] hover:text-[#FF8C00] underline decoration-dotted transition-all opacity-80 hover:opacity-100"
+                    href="#">Mesa de Regalos</a>
+            </div>
+            <p class="font-serif text-sm italic text-[#D4D4D4] opacity-50">© MMXXIV El Camino al Mictlán</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
